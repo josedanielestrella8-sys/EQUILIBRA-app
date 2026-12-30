@@ -1,0 +1,22 @@
+@import "tailwindcss";
+@theme {
+  --font-sans: Inter, system-ui, sans-serif;
+  --font-display: Poppins, Inter, sans-serif;
+  --color-navy: #142a4a;
+  --color-navy-soft: #223e66;
+  --color-sage: #7fbf9b;
+  --color-sage-dark: #2f7656;
+  --color-sage-light: #e4f3ea;
+  --color-mist: #f3f5f8;
+  --color-line: #e1e6ee;
+}
+body { @apply bg-mist text-navy font-sans antialiased; }
+h1,h2,h3 { @apply font-display; }
+input,select { font-size: 16px !important; }
+input,select { @apply w-full rounded-xl border border-line bg-white px-3 py-2 text-sm; }
+:focus-visible { outline: 3px solid #7fbf9b; outline-offset: 2px; }
+:root[data-tema='durazno'] { --color-navy: #6b3a2a; --color-navy-soft: #855040; --color-sage: #ffbe9d; --color-sage-dark: #a04a28; --color-sage-light: #ffe8dc; --color-mist: #fff6f1; --color-line: #f6ded2; }
+:root[data-tema='rosa'] { --color-navy: #6a2c4a; --color-navy-soft: #843c60; --color-sage: #f7aecb; --color-sage-dark: #a63565; --color-sage-light: #fde5ee; --color-mist: #fff5f8; --color-line: #f4dbe6; }
+:root[data-tema='lavanda'] { --color-navy: #3f3566; --color-navy-soft: #544884; --color-sage: #c5b6f0; --color-sage-dark: #6249a8; --color-sage-light: #eee9fc; --color-mist: #f8f6fe; --color-line: #e4def5; }
+:root[data-tema='menta'] { --color-navy: #174a45; --color-navy-soft: #22625b; --color-sage: #9fe0cc; --color-sage-dark: #1f7563; --color-sage-light: #def5ee; --color-mist: #f3fbf8; --color-line: #d6ece5; }
+:root[data-tema='cielo'] { --color-navy: #1f4568; --color-navy-soft: #2d5c87; --color-sage: #a9d4f5; --color-sage-dark: #22699c; --color-sage-light: #e2f1fc; --color-mist: #f4f9fe; --color-line: #d8e8f5; }
